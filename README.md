@@ -1,2 +1,2 @@
-# bingbing_suondpack
-bingbing suondpack by bilibili GEZIQIQIU
+# bingbing_soundpack
+bingbing soundpack by bilibili GEZIQIQIU
